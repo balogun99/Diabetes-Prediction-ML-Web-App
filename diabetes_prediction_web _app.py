@@ -11,7 +11,7 @@ import pickle
 import streamlit as st
 
 # loading the saved model
-loaded_model = pickle.load(open('/Users/macbookpro/Desktop/ML & DL & GENAI Projects/Machine Learning/Diabetes Predictive System/trained_model_new.sav', 'rb'))                              
+loaded_model = pickle.load(open('trained_model_new.sav', 'rb'))                              
 
 
 # creating a function for prediction

@@ -9,7 +9,7 @@ import numpy as np
 import pickle
 
 # loading the saved model
-loaded_model = pickle.load(open('/Users/macbookpro/Desktop/ML & DL & GENAI Projects/Machine Learning/Diabetes Predictive System/trained_model_new.sav', 'rb'))                                
+loaded_model = pickle.load(open('trained_model_new.sav', 'rb'))                                
 
 input_data = (5,166,72,19,175,25.8,0.587,51) # non-diabetic
 #input_data = (6,148,72,35,0,33.6,0.627,50) # diabetic
